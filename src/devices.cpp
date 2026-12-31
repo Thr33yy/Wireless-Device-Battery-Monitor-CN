@@ -79,6 +79,7 @@ void PollEveryDriver(PollContext& ctx) {
     PollSprime(ctx);
     PollVgnV98Pro(ctx);
     PollVgn(ctx);        // VGN OMNISOUND (ZHOUTING) headset on its 372E:10BB 2.4 GHz receiver, exact ids only
+    PollEweadn(ctx);     // 前行者 EWEADN S9 Pro on the 372E:1026 8K receiver (FF00 report 0x03)
     PollAkko(ctx);       // Akko V9 Dash Pro / Dash V9 Ultra receivers (before Rongyuan)
     PollRongyuan(ctx);
     PollVgnTurbo(ctx);   // VGN Dragonfly Turbo (391D kc2), before PollSonix / VGN ids
